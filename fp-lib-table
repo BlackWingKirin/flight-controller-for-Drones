@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Curso libreria")(type "KiCad")(uri "${KIPRJMOD}/Curso libreria.pretty")(options "")(descr ""))
+)
